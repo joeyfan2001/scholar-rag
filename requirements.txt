@@ -1,0 +1,11 @@
+
+chromadb
+langchain-text-splitters
+openai
+sentence-transformers
+
+rank-bm25
+
+
+requests
+python-dotenv
